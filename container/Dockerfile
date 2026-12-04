@@ -4,7 +4,7 @@
 FROM node:22-slim
 
 # Install system dependencies for Chromium
-RUN apt-get update && apt-get install -y \
+RUN apt-get update -o Acquire::ForceIPv4=true && apt-get install -y \
     chromium \
     fonts-liberation \
     fonts-noto-color-emoji \
